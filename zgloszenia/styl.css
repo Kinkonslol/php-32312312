@@ -1,0 +1,43 @@
+*{
+    font-family: Tahoma;
+}
+.header{
+    background-color: maroon;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.lewy {
+    background-color: lightsalmon;
+    width: 50%;
+    height: 500px;
+    float: left;
+}
+.prawy {
+    background-color: darksalmon;
+     width: 50%;
+    height: 500px;
+    float: right;
+}
+.footer {
+    background-color: maroon;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+h3{
+    text-align: center;
+}
+table, th,td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    color: maroon;
+}
+table {
+    width: 100%;
+    margin: 0 auto;
+}
